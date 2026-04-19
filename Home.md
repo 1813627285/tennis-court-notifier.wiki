@@ -1,4 +1,4 @@
-テニスコート通知システム (Tennis Court Notifier)
+[text](url)テニスコート通知システム (Tennis Court Notifier)
 
 1. 開発背景 
 東京都内のテニスコートは人気があります、予約は難しいです。
@@ -22,7 +22,6 @@ Libraries: Jsoup (Scraping), Spring Mail (Notification)
 Build Tool: Maven
 
 4. ドキュメント
-基本設計
-DB設計
-API仕様
-
+[[基本設計 - Requirements_Detail]]
+[[DB設計 - Database_Schema]]
+[[API仕様 - API_Definition]]
