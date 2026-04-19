@@ -1,4 +1,4 @@
-[text](url)テニスコート通知システム (Tennis Court Notifier)
+テニスコート通知システム (Tennis Court Notifier)
 
 1. 開発背景 
 東京都内のテニスコートは人気があります、予約は難しいです。
