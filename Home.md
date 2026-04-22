@@ -24,6 +24,6 @@ Build Tool: Maven
 
 
 ## 4. ドキュメント
-[[基本設計 - Requirements_Detail]]
-[[DB設計 - Database_Schema]]
-[[API仕様 - API_Definition]]
+[[基本設計]]
+[[DB設計]]
+[[API仕様]]
