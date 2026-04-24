@@ -26,7 +26,7 @@
 | `password` | パスワード | VARCHAR(255) | NN | ハッシュ化して保存 |
 | `email` | メールアドレス | VARCHAR(100) | - | 通知受信用 |
 | `line_token` | LINEトークン | VARCHAR(128) | - | LINE Notify連携用 |
-| `created_at` | 作成日時 | TIMESTAMP | DEFAULT NOW | |
+| `created_at` | 作成日時 | DATETIME | DEFAULT NOW | |
 
 ### 3.2 `parks` (公園マスタ)
 | 物理名 | 論理名 | データ型 | 制約 | 備考 |
