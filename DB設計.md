@@ -21,7 +21,7 @@
 ### 3.1 `users` (ユーザーマスタ)
 | 物理名 | 論理名 | データ型 | 制約 | 備考 |
 | :--- | :--- | :--- | :--- | :--- |
-| `user_id` | ユーザーID | BIGINT | PK, AI | システム自動採番 |
+| `user_id` | ユーザーID | INT | PK, AI | システム自動採番 |
 | `username` | ユーザー名 | VARCHAR(50) | UQ, NN | ログイン用 |
 | `password` | パスワード | VARCHAR(255) | NN | ハッシュ化して保存 |
 | `email` | メールアドレス | VARCHAR(100) | - | 通知受信用 |
